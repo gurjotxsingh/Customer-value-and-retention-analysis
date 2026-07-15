@@ -3,4 +3,5 @@ D2C Retntion project
 
 
 Here's the complete link
-https://drive.google.com/drive/folders/18vd0DeDO-LXKad3ZUi4JUp0ZVwT7KGgo?usp=sharing
+
+https://github.com/gurjotxsingh/Decoding-Customer-Value-D2C-Fashion-Retailer
